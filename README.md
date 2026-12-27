@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Weio provides an AI-powered platform that enables developers to integrate conversational chat, request handling, and result generation via a simple OpenAI‑compatible /v1 API endpoint. Users can access a free browser‑based chat tier or choose paid plans starting at $5 per month for higher compute limits. The service offers model selection, team collaboration, and agent tools, all accessible through the Weio workspace and API. Documentation, pricing, and support are available on the website.
+Weio, Inc. (California) offers AI chat in the browser, an OpenAI-compatible /v1 API at https://api.weio.ai/v1, and Weio Coder, a terminal coding assistant, from one account. The free tier is $0 browser chat only and does not include the API. API access comes with every paid plan - Lite $5/month, Solo $9/month and Plus $19/month, plus the individual Pro sizes Pro $100, Duo $200, Penta $500 and Deca $1,000 a month - each including chat, the /v1 API and Weio Coder on a flat monthly allowance that pauses rather than billing overage. Prices are in USD plus applicable tax; accounts are for US adults 18+. Team, Business and Scale plans are announced but not open for sign-up.
 
-**Areas:** AI Chat · API · Compute Tiers
+**Areas:** AI Chat · Compute Tiers
 
 ## Weio on APIs.io
 
@@ -119,8 +119,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://weio.ai/)
 - [Documentation](https://weio.ai/docs)
+- [Getting started](https://weio.ai/quickstart)
 - [API reference](https://weio.ai/api)
 - [Pricing](https://weio.ai/pricing)
+- [Support](https://weio.ai/help/)
 - [Changelog](https://app.weio.ai/changelog)
 - [Security](https://weio.ai/security)
 - [Terms of service](https://weio.ai/terms)
@@ -129,25 +131,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.8** — developing · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 38.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 49.3 |
-| Contract governance | 79.1 |
-| Operational transparency | 42.1 |
+| Discoverability | 64.3 |
+| Contract quality | 23.9 |
+| Contract governance | 22.0 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 73.2 |
+| Access clarity | 61.7 |
 
-**Agent readiness 20.3** — agent-aware
+**Agent readiness 16.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -166,6 +168,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
